@@ -1,0 +1,22 @@
+.prices {
+  @include section();
+  background-color: $lighterGray;
+
+  &__title {
+    @include h2($align: center);
+  }
+
+  &__items {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+
+    @media ($desktop) {
+      flex-direction: row;
+      justify-content: center;
+      gap: 5.5rem;
+      align-items: flex-end;
+    }
+  }
+}

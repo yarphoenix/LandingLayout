@@ -1,0 +1,56 @@
+.footer {
+  &__main {
+    @include section();
+    background-color: $primaryColor;
+  }
+
+  &__title {
+    @include h2($white);
+    font-weight: 600;
+  }
+
+  &__contacts {
+    display: flex;
+    flex-direction: column;
+
+    @media ($desktop) {
+      flex-direction: row;
+      justify-content: center;
+    }
+  }
+
+  &__contacts-form {
+    display: flex;
+    gap: 2.1rem;
+    flex-direction: column;
+    align-items: stretch;
+
+    @media ($desktop) {
+      flex-basis: 50rem;
+    }
+  }
+
+  &__contacts-input {
+    @extend %input;
+  }
+
+  &__contacts-textarea {
+    @extend %textarea;
+  }
+
+  &__submit {
+    @extend %button;
+  }
+
+  &__copyright {
+    background-color: $lighterGray;
+    padding: 0.5rem 0 0.4rem;
+
+    &-text {
+      text-align: center;
+      font-size: 1.2rem;
+      color: $secondaryColor;
+      letter-spacing: 0.3px;
+    }
+  }
+}

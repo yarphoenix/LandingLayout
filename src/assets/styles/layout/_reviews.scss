@@ -1,0 +1,27 @@
+.reviews {
+  @include section();
+  background-color: $lighterGray;
+
+  &__title {
+    @include h2($align: center);
+  }
+
+  &__items {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+    @media ($desktop) {
+      flex-direction: row;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+
+    .review {
+      @media ($desktop) {
+        flex-basis: calc(50% - 1.7rem);
+      }
+    }
+  }
+}

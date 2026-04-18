@@ -1,0 +1,120 @@
+@mixin h1($color: $white) {
+  font-size: 4rem;
+  color: $color;
+  font-family: $mainFont;
+  text-shadow: $mainShadow;
+  margin-bottom: 1.8rem;
+
+  @media ($tablet) {
+    font-size: 5.9rem;
+    margin-bottom: 3rem;
+  }
+}
+
+@mixin h2($color: $primaryColor, $align: center) {
+  font-size: 3rem;
+  color: $color;
+  text-align: $align;
+  line-height: 1.2;
+  margin-bottom: 1.8rem;
+  font-weight: normal;
+
+  @media ($tablet) {
+    font-size: 4.5rem;
+    margin-bottom: 3rem;
+  }
+}
+
+@mixin h3($color: $primaryColor) {
+  font-size: 2.4rem;
+  color: $color;
+  line-height: 1.25;
+  font-weight: normal;
+
+  @media ($tablet) {
+    font-size: 3.5rem;
+  }
+}
+
+@mixin p1($color: $textColor) {
+  font-size: 1.6rem;
+  color: $color;
+  line-height: 1.5;
+
+  @media ($tablet) {
+    font-size: 1.8rem;
+  }
+}
+
+@mixin p2($color: $textColor) {
+  font-size: 1.4rem;
+  color: $color;
+  line-height: 1.29;
+
+  @media ($tablet) {
+    font-size: 1.6rem;
+  }
+}
+
+@mixin lead($color: $white) {
+  font-size: 2rem;
+  color: $color;
+  line-height: 1.8;
+  text-shadow: $mainShadow;
+
+  @media ($tablet) {
+    font-size: 2rem;
+  }
+}
+
+@mixin image($background-color: $primaryColor) {
+  background-color: $background-color;
+  object-fit: cover;
+  object-position: center;
+}
+
+@mixin section($paddingTop: 5rem, $paddingBottom: 5rem) {
+  padding-top: $paddingTop;
+  padding-bottom: $paddingBottom;
+}
+
+%button {
+  display: inline-block;
+  border: none;
+  background-color: $white;
+  color: $primaryColor;
+  padding: 1.4rem 4.8rem;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  text-transform: uppercase;
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  cursor: pointer;
+  line-height: 1;
+  user-select: none;
+
+  &:hover {
+    background-color: darken($color: $white, $amount: 10%);
+  }
+
+  &:focus {
+    outline: none;
+  }
+}
+
+%input {
+  background-color: $white;
+  color: $secondaryColor;
+  padding: 1.4rem 1rem;
+  line-height: 1;
+  font-size: 1.6rem;
+  border: none;
+  border-radius: 0.5rem;
+}
+
+%textarea {
+  @extend %input;
+  height: 7rem;
+  resize: none;
+}
